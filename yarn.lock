@@ -4935,8 +4935,8 @@ __metadata:
   linkType: hard
 
 "javascript-obfuscator@npm:^5.3.0":
-  version: 5.12.0
-  resolution: "javascript-obfuscator@npm:5.12.0"
+  version: 5.12.1
+  resolution: "javascript-obfuscator@npm:5.12.1"
   dependencies:
     "@javascript-obfuscator/escodegen": "npm:2.4.2"
     "@javascript-obfuscator/estraverse": "npm:5.4.0"
@@ -4963,7 +4963,7 @@ __metadata:
     tslib: "npm:2.8.1"
   bin:
     javascript-obfuscator: bin/javascript-obfuscator
-  checksum: 10c0/d3f5a32bee0359a1c06916656785a3d3e925df5c2cb1ef28d324ff1c3be76d98b3d9e212db19d2f4fdbcfcfb263e827e11eff60f215d5104f1248aec4d14e6e9
+  checksum: 10c0/c43510b6c61b90665411e6f5f6cd6d60c9e78336cb3eb3ac2409bd0cbd07e8365da81c07580ff02b65c2f21d033e35e5a8a8c4c8e3ae635f1a31bb281136fbda
   languageName: node
   linkType: hard
 
